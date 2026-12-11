@@ -4,16 +4,18 @@
 
 Ce dépôt public distribue **l'exécutable** FasterExile Local (release) et le **code MIT du reader local** (`reader/`). Le code complet du projet (UI, données de campagne, orchestrateur, vocal) reste protégé dans un dépôt privé — modèle B hybride. Données indexées **0.5.5** (105 étapes, Actes 1-4).
 
-## 1. Installer l'exe (double-clic)
+## 1. Installer (installateur per-user ou exe portable)
 
-1. Télécharger `FasterExile-local.exe` **et** `SHA256SUMS` (+ `README_LOCAL.md`) depuis la release **v0.5.5-local3** (panel overlay visible dès le lancement, **icône tray** clic droit/double-clic, journal `runs/fasterexile.log`, hotkey `Ctrl+F9`, ✕ ou tray pour quitter).
+1. Télécharger depuis la release **v0.5.5-local4** : soit **`FasterExile-Setup-0.5.5-local4.exe`** (installateur per-user **sans admin**, recommandé — choix des 3 chemins PoE2/exe/données, raccourcis, désinstallation avec conservation des données sur demande ; voir `README_LOCAL.md` §1bis), soit `FasterExile-local.exe` portable + `SHA256SUMS` (+ `README_LOCAL.md`). Panel overlay visible dès le lancement, **icône tray** clic droit/double-clic, journal `runs/fasterexile.log`, hotkey `Ctrl+F9`, ✕ ou tray pour quitter.
 2. **Vérifier l'empreinte AVANT d'exécuter** (PowerShell) :
    ```powershell
+   Get-FileHash .\FasterExile-Setup-0.5.5-local4.exe -Algorithm SHA256
    Get-FileHash .\FasterExile-local.exe -Algorithm SHA256
    ```
-   Comparer (insensible à la casse) à la ligne `FasterExile-local.exe` de `SHA256SUMS`.
-   Ne jamais exécuter un exe dont le hash diffère. (`NOTICE` et `LICENSE`, aussi couverts
-   par `SHA256SUMS`, sont à la racine de ce dépôt.)
+   Comparer (insensible à la casse) aux lignes correspondantes de `SHA256SUMS` (couvre
+   **les 2 binaires** : installateur + exe). Ne jamais exécuter un fichier dont le hash
+   diffère. (`NOTICE` et `LICENSE`, aussi couverts par `SHA256SUMS`, sont à la racine de
+   ce dépôt.)
 3. Double-clic `FasterExile-local.exe`. Windows SmartScreen peut afficher « Windows a
    protégé votre ordinateur » (binaire **non signé** Authenticode) : **Informations
    complémentaires → Exécuter quand même**, après avoir vérifié le hash à l'étape 2.
