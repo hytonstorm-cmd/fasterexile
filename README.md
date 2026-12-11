@@ -6,7 +6,7 @@ Ce dépôt public distribue **l'exécutable** FasterExile Local (release) et le 
 
 ## 1. Installer l'exe (double-clic)
 
-1. Télécharger `FasterExile-local.exe` **et** `SHA256SUMS` (+ `README_LOCAL.md`) depuis la release **v0.5.5-local2** (panel overlay visible dès le lancement, journal `runs/fasterexile.log`, hotkey `Ctrl+F9`, ✕ pour quitter).
+1. Télécharger `FasterExile-local.exe` **et** `SHA256SUMS` (+ `README_LOCAL.md`) depuis la release **v0.5.5-local3** (panel overlay visible dès le lancement, **icône tray** clic droit/double-clic, journal `runs/fasterexile.log`, hotkey `Ctrl+F9`, ✕ ou tray pour quitter).
 2. **Vérifier l'empreinte AVANT d'exécuter** (PowerShell) :
    ```powershell
    Get-FileHash .\FasterExile-local.exe -Algorithm SHA256
@@ -22,8 +22,10 @@ Ce dépôt public distribue **l'exécutable** FasterExile Local (release) et le 
    **Parcourir** + verdict. Choisir l'emplacement de `config.json` : portable à côté de
    l'exe ou `%APPDATA%\FasterExile`, puis **Enregistrer et continuer**. La page
    **http://localhost:8765** s'ouvre et le panel apparaît en bas d'écran.
-5. Quitter : bouton **✕** du panel. Relancer l'exe ouvre simplement la page — **jamais de
-   double serveur**.
+5. **Icône tray** (zone de notification) : clic droit = menu « Ouvrir la page locale /
+   Afficher-masquer panel / **Quitter FasterExile** », double-clic = page. **Quitter :
+   bouton ✕ du panel ou tray → Quitter FasterExile** (fonctionne même panel masqué).
+   Relancer l'exe ouvre simplement la page — **jamais de double serveur**.
 
 Windows 10/11 x64. Aucune installation de Python requise (tout est embarqué).
 
