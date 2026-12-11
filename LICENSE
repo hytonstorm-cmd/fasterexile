@@ -1,0 +1,60 @@
+FasterExile Local — LICENCE FAN-CONTENT PROPRIÉTAIRE (exécutable)
+=================================================================
+
+Copyright (c) 2026 FasterExile contributors. Tous droits réservés, sauf les
+permissions expressément accordées ci-dessous.
+
+FasterExile is a fan-made community tool and is not affiliated with, endorsed, or sponsored by Grinding Gear Games. Path of Exile and all related assets, icons, and trademarks are the property of Grinding Gear Games.
+
+1. PÉRIMÈTRE
+   La présente licence couvre l'EXÉCUTABLE « FasterExile Local » et ses
+   composants de distribution : orchestrateur (entry_local.py), assistant de
+   premier lancement (first_run.py), détection (detect_poe2.py), script de
+   build (build_local_exe.py), fiche embarquée et assets embarqués.
+   Le READER local (FasterExile/reader/log_watcher.py) est un composant DISTINCT,
+   publié sous licence MIT publique (reader/LICENSE, reproduite dans NOTICE §2).
+   Les composants tiers conservent leurs licences : Lailloken Exile-UI MIT,
+   police Cinzel SIL OFL 1.1, assets © Grinding Gear Games (voir NOTICE).
+
+2. PERMISSIONS (gratuites, non commerciales)
+   - Usage personnel gratuit de l'exécutable, sans limite de durée.
+   - Copie et redistribution de l'exécutable NON MODIFIÉ, gratuitement, avec
+     LICENSE, NOTICE et SHA256SUMS intacts et l'empreinte SHA-256 vérifiable.
+   - Lecture du code source embarqué et des scripts de build à des fins
+     d'audit, de transparence et de vérification de conformité (pilier D).
+
+3. INTERDICTIONS
+   - Tout usage COMMERCIAL : vente, location, monétisation directe ou indirecte
+     (publicité, don obligatoire, bundle payant), sans validation préalable de
+     la politique fan-content de Grinding Gear Games.
+   - Redistribution de versions MODIFIÉES de l'exécutable ou des assets GGG.
+   - Retrait ou altération des mentions légales, du disclaimer GGG, des
+     licences tierces (NOTICE) ou des empreintes SHA256SUMS.
+   - Toute présentation suggérant un endorsement, un partenariat ou une
+     affiliation avec Grinding Gear Games.
+
+4. ASSETS GRINDING GEAR GAMES
+   Icônes du jeu (items, gemmes, boss, minimap) et charte visuelle :
+   © Grinding Gear Games, utilisées sous tolérance fan-content ; aucune
+   propriété revendiquée. Toute monétisation = validation préalable de la
+   politique fan-content GGG.
+
+5. CONFORMITÉ ToS GGG
+   Lecture seule de Client.txt (ouverture en partage lecture) ; AUCUNE lecture
+   mémoire RAM du process jeu, AUCUNE injection, AUCUNE simulation d'inputs /
+   macros / automatisation de clics. Copie de regex vendor uniquement sur clic
+   utilisateur. Données de campagne indexées 0.5.5 (resync 1.0 = nouveau build).
+
+6. ABSENCE DE GARANTIE / LIMITATION DE RESPONSABILITÉ
+   L'exécutable est fourni « TEL QUEL », sans garantie d'aucune sorte, expresse
+   ou implicite (commercialisation, adéquation à un usage, absence de bugs).
+   En aucun cas les auteurs ne pourront être tenus responsables de dommages
+   directs ou indirects liés à son usage.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
