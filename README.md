@@ -6,7 +6,7 @@ Ce dépôt public distribue **l'exécutable** FasterExile Local (release) et le 
 
 ## 1. Installer l'exe (double-clic)
 
-1. Télécharger `FasterExile-local.exe` **et** `SHA256SUMS` (+ `README_LOCAL.md`) depuis la release **v0.5.5-local1**.
+1. Télécharger `FasterExile-local.exe` **et** `SHA256SUMS` (+ `README_LOCAL.md`) depuis la release **v0.5.5-local2** (panel overlay visible dès le lancement, journal `runs/fasterexile.log`, hotkey `Ctrl+F9`, ✕ pour quitter).
 2. **Vérifier l'empreinte AVANT d'exécuter** (PowerShell) :
    ```powershell
    Get-FileHash .\FasterExile-local.exe -Algorithm SHA256
